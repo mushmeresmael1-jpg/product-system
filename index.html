@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Information System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+  <header><h1>Product Information System</h1><p>HTML Version · Browser-based CRUD</p></header>
+  <section class="panel">
+    <h2 id="formTitle">Add New Record</h2>
+    <form id="recordForm"></form>
+    <p id="message" role="status"></p>
+  </section>
+  <section class="panel">
+    <h2>Records</h2>
+    <div class="table-wrap"><table><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table></div>
+  </section>
+</main>
+<dialog id="detailsDialog"><h2>Record Details</h2><div id="details"></div><form method="dialog"><button>Close</button></form></dialog>
+<script>window.CASE_CONFIG = {"title": "Product Information System", "table": "products", "fields": [{"name": "product_name", "label": "Product Name", "type": "text", "extra": 100}, {"name": "category", "label": "Category", "type": "text", "extra": 50}, {"name": "price", "label": "Price", "type": "number", "extra": null}, {"name": "stock", "label": "Stock", "type": "number", "extra": null}], "wholeNums": ["stock"], "case": "product-system"};</script>
+<script src="app.js"></script>
+</body>
+</html>
